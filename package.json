@@ -1,0 +1,13 @@
+{
+  "name": "@kuiming/a2a-mcp-server",
+  "version": "1.0.0",
+  "description": "A2A Bridge as MCP Server - Connect MCP clients to A2A agents",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["mcp", "a2a", "agent", "bridge"],
+  "license": "MIT"
+}
